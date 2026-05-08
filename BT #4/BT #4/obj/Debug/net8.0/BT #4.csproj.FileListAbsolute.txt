@@ -1,0 +1,4 @@
+D:\Download\BT #4\BT #4\obj\Debug\net8.0\BT #4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download\BT #4\BT #4\obj\Debug\net8.0\BT #4.AssemblyInfoInputs.cache
+D:\Download\BT #4\BT #4\obj\Debug\net8.0\BT #4.AssemblyInfo.cs
+D:\Download\BT #4\BT #4\obj\Debug\net8.0\BT #4.csproj.CoreCompileInputs.cache
